@@ -1,0 +1,46 @@
+{
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 76,
+  "counterClosewise": false,
+  "dynamicBindingPathList": [
+    {
+      "key": "fillColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "progress"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "fillColor": "{{appsmith.theme.colors.primaryColor}}",
+  "isCanvas": false,
+  "isIndeterminate": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "0tvz0pskil",
+  "leftColumn": 13,
+  "mobileBottomRow": 69,
+  "mobileLeftColumn": 1,
+  "mobileRightColumn": 29,
+  "mobileTopRow": 65,
+  "needsErrorInfo": false,
+  "originalBottomRow": 71,
+  "originalTopRow": 67,
+  "parentColumnSpace": 12.580078125,
+  "parentId": "59rw5mx0bq",
+  "parentRowSpace": 10,
+  "progress": "{{ getResumenHoras.data[0].porcentaje }}",
+  "progressType": "linear",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 41,
+  "showResult": true,
+  "steps": 1,
+  "topRow": 72,
+  "type": "PROGRESS_WIDGET",
+  "version": 1,
+  "widgetId": "0zosjaqh64",
+  "widgetName": "progFacturadoCopy"
+}

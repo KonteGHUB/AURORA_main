@@ -1,0 +1,15 @@
+UPDATE public."emisores" SET
+		"nombre" = '{{update_form_emisores.fieldState.nombre.isVisible ? update_form_emisores.formData.nombre : update_form_emisores.sourceData.nombre}}',
+    "razon_social" = '{{update_form_emisores.fieldState.razon_social.isVisible ? update_form_emisores.formData.razon_social : update_form_emisores.sourceData.razon_social}}',
+		"regimen_fiscal" = '{{update_form_emisores.fieldState.regimen_fiscal.isVisible ? update_form_emisores.formData.regimen_fiscal : update_form_emisores.sourceData.regimen_fiscal}}',
+		"cp" = '{{update_form_emisores.fieldState.cp.isVisible ? update_form_emisores.formData.cp : update_form_emisores.sourceData.cp}}',
+		"calle" = '{{update_form_emisores.fieldState.calle.isVisible ? update_form_emisores.formData.calle : update_form_emisores.sourceData.calle}}',
+		"noint" = '{{update_form_emisores.fieldState.noint.isVisible ? update_form_emisores.formData.noint : update_form_emisores.sourceData.noint}}',
+		"noext" = '{{update_form_emisores.fieldState.noext.isVisible ? update_form_emisores.formData.noext : update_form_emisores.sourceData.noext}}',
+		"colonia" = '{{update_form_emisores.fieldState.colonia.isVisible ? update_form_emisores.formData.colonia : update_form_emisores.sourceData.colonia}}',
+		"ciudad" = '{{update_form_emisores.fieldState.ciudad.isVisible ? update_form_emisores.formData.ciudad : update_form_emisores.sourceData.ciudad}}',
+		"correo_notificaciones" = '{{update_form_emisores.fieldState.correo_notificaciones.isVisible ? update_form_emisores.formData.correo_notificaciones : update_form_emisores.sourceData.correo_notificaciones}}',
+		"correo_notificaciones_cc" = '{{update_form_emisores.fieldState.correo_notificaciones_cc.isVisible ? update_form_emisores.formData.correo_notificaciones_cc : update_form_emisores.sourceData.correo_notificaciones_cc}}',
+		"correo_contadora" = '{{update_form_emisores.fieldState.correo_contadora.isVisible ? update_form_emisores.formData.correo_contadora : update_form_emisores.sourceData.correo_contadora}}',
+		"correo_contadora_cc" = '{{update_form_emisores.fieldState.correo_contadora_cc.isVisible ? update_form_emisores.formData.correo_contadora_cc : update_form_emisores.sourceData.correo_contadora_cc}}'
+	WHERE "rfc" = {{data_table_emisores.selectedRow.rfc}};

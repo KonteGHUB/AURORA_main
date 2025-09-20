@@ -1,0 +1,2 @@
+DELETE FROM public."registrotiempo"
+  WHERE "idregistrotiempo" = {{data_table.triggeredRow.idregistrotiempo}};

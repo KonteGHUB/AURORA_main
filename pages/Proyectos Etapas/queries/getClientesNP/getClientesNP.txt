@@ -1,0 +1,1 @@
+SELECT idcliente as value, cliente as label FROM public."clientes" order by cliente DESC

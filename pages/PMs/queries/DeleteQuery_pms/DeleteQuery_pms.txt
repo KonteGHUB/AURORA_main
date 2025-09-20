@@ -1,0 +1,2 @@
+DELETE FROM public."pms"
+  WHERE "idpm" = {{data_table_pms.triggeredRow.idpm}};

@@ -1,0 +1,10 @@
+select f.estatus_envio ,f.folio, f.fecha_emision, f.descripcion ,  
+f.total, p.proyecto, p.idpm,
+pms.nombre, pms.correo, c.correo_pago,
+c.correo_pago_cc, c.nombre_persona_pago
+from facturas_cxc f
+inner join proyectos p on f.idproyecto = p.idproyecto
+inner join pms on p.idpm = pms.idpm
+inner join clientes c on pms.idcliente = c.idcliente
+where estatus_envio = 'pendiente' and 
+p.idpm = {{selectPM.selectedOptionValue}}

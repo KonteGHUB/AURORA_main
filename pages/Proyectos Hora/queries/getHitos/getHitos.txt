@@ -1,0 +1,5 @@
+select cep.descripcion as name, cep.clave as code
+from catalogo_estatus_proyecto cep 
+where cep.tipo_proyecto = 'por_hitos' 
+and activo = true
+order by cep.orden

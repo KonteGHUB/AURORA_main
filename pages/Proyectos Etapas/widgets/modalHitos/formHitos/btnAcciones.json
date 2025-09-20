@@ -1,0 +1,126 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 5,
+  "boxShadow": "none",
+  "buttonVariant": "PRIMARY",
+  "childStylesheet": {
+    "button": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    }
+  },
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "groupButtons.groupButton1.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButton2.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonxtx5h0o9ax.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonxtx5h0o9ax.isDisabled"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "groupButtons.groupButton1.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton2.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonxtx5h0o9ax.isVisible"
+    },
+    {
+      "key": "groupButtons.groupButtonxtx5h0o9ax.isDisabled"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "groupButtons.groupButton1.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton2.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonxtx5h0o9ax.onClick"
+    }
+  ],
+  "groupButtons": {
+    "groupButton1": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+      "buttonType": "SIMPLE",
+      "disabledWhenInvalid": true,
+      "iconName": "new-person",
+      "id": "groupButton1",
+      "index": 0,
+      "isDisabled": false,
+      "isVisible": false,
+      "label": "Autorización PM",
+      "menuItems": {},
+      "onClick": "{{ \n  getContactosProyecto.run(() => {\n    inputPara.setValue(getContactosProyecto.data[0].correo_pm)\n\t\t\n\t\t\n  }) \n}}",
+      "placement": "CENTER",
+      "widgetId": ""
+    },
+    "groupButton2": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+      "buttonType": "SIMPLE",
+      "disabledWhenInvalid": true,
+      "iconName": "calculator",
+      "id": "groupButton2",
+      "index": 1,
+      "isDisabled": false,
+      "isVisible": false,
+      "label": "Facturar",
+      "menuItems": {},
+      "onClick": "{{ \n  getContactosProyecto.run(() => {\n    inputPara.setValue(getContactosProyecto.data[0].correo_contadora)\n  }) \n}}",
+      "placement": "CENTER",
+      "widgetId": ""
+    },
+    "groupButtonxtx5h0o9ax": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+      "buttonType": "SIMPLE",
+      "iconName": "delete",
+      "id": "groupButtonxtx5h0o9ax",
+      "index": 2,
+      "isDisabled": "{{ tableFacturas.selectedRow.idproyecto == \"\" }}",
+      "isSeparator": false,
+      "isVisible": "true",
+      "itemType": "BUTTON",
+      "label": "Cancelar",
+      "menuItems": {},
+      "onClick": "{{showModal(modalCancelarFactura.name);}}",
+      "placement": "CENTER",
+      "variant": "filled",
+      "widgetId": "x7d0zq0psz"
+    }
+  },
+  "isCanvas": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "g5uq7pvoqo",
+  "leftColumn": 44,
+  "minWidth": 450,
+  "mobileBottomRow": 6,
+  "mobileLeftColumn": 38,
+  "mobileRightColumn": 62,
+  "mobileTopRow": 2,
+  "needsErrorInfo": false,
+  "orientation": "horizontal",
+  "parentColumnSpace": 11.720703125,
+  "parentId": "ma2krq2shu",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 54,
+  "topRow": 1,
+  "type": "BUTTON_GROUP_WIDGET",
+  "version": 1,
+  "widgetId": "1lmzpx2mx6",
+  "widgetName": "btnAcciones"
+}

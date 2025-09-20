@@ -1,0 +1,9 @@
+select 
+  p.subtotal as cotizado, 
+  coalesce(sum(fc.subtotal),0) as facturado,
+  round( (coalesce(sum(fc.subtotal),0) / nullif(p.subtotal,0)) * 100 , 2 ) as porcentaje
+from proyectos p 
+left join facturas_cxc fc 
+  on fc.idproyecto = p.idproyecto 
+where p.idproyecto = {{data_table.selectedRow.idproyecto}}
+group by p.subtotal;

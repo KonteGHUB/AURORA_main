@@ -1,0 +1,5 @@
+select h.clave as value, h.descripcion as label 
+from catalogo_estatus_proyecto h
+where h.tipo_proyecto = 'por_hitos'
+and h.clave not in (select hp.nombre from hitos_proyecto hp where hp.idproyecto = {{data_table.selectedRow.idproyecto}})
+order by h.orden 

@@ -1,0 +1,6 @@
+select  c.cliente, p.ceco, f.folio, 
+f.descripcion, f.fecha_pagada, f.total
+from facturas_cxc f 
+inner join proyectos p on p.idproyecto = f.idproyecto
+inner join clientes c on c.idcliente = p.idcliente
+where cast(f.fecha_pagada as date) = '{{datepickerPagada.selectedDate}}'

@@ -1,0 +1,1 @@
+SELECT idpm as value, nombre as label, idcliente FROM public."pms" 

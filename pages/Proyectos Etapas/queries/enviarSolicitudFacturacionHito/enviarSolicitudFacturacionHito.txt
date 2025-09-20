@@ -1,0 +1,10 @@
+{
+	"VOBO": true,
+	"NombreProyecto": '{{data_table.selectedRow.proyecto}}',
+	"OrdenCompra": '{{data_table.selectedRow.oc}}',
+	"EstatuProyecto": '{{data_table.selectedRow.estatus}}',
+	"Cliente": '{{data_table.selectedRow.nombre_cliente}}',
+  "idproyecto": "{{idproyecto_hito.text}}",
+  "hito_alcanzado": "{{inputDescHitoFact.text}}",	
+  "MontoFacturar": "{{currencyMontoFact.text}}"
+}

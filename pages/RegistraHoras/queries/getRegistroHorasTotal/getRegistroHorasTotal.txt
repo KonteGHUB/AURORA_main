@@ -1,0 +1,1 @@
+SELECT COUNT(*) AS total FROM public."vista_registrotiempo_extendido_50dias";

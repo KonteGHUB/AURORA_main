@@ -1,0 +1,1 @@
+select count(*) as numerohitos from hitos_proyecto where idproyecto  = {{data_table.selectedRow.idproyecto}}

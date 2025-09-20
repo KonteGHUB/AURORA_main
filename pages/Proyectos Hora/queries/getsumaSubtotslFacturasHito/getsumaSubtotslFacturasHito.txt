@@ -1,0 +1,9 @@
+SELECT 
+  status,
+  SUM(subtotal) AS sum_subtotal
+FROM 
+  public."facturas_cxc"
+WHERE 
+  idproyecto = {{data_table.selectedRow.idproyecto}}
+GROUP BY 
+  status;

@@ -1,0 +1,11 @@
+UPDATE public."registrotiempo" SET
+		"actividad" = '{{update_form.fieldState.actividad.isVisible ? update_form.formData.actividad : update_form.sourceData.actividad}}',
+		"fecha" = '{{update_form.fieldState.fecha.isVisible ? update_form.formData.fecha : update_form.sourceData.fecha}}',
+    "idproyecto" = '{{update_form.fieldState.idproyecto.isVisible ? update_form.formData.idproyecto : update_form.sourceData.idproyecto}}',
+		"idconsultor" = '{{update_form.fieldState.idconsultor.isVisible ? update_form.formData.idconsultor : update_form.sourceData.idconsultor}}',
+		"horas" = '{{update_form.fieldState.horas.isVisible ? update_form.formData.horas : update_form.sourceData.horas}}',
+		"mesaño" = '{{update_form.fieldState.mesaño.isVisible ? update_form.formData.mesaño : update_form.sourceData.mesaño}}',
+		"reportadocte" = '{{update_form.fieldState.reportadocte.isVisible ? update_form.formData.reportadocte : update_form.sourceData.reportadocte}}',
+		"registradosistemacte" = '{{update_form.fieldState.registradosistemacte.isVisible ? update_form.formData.registradosistemacte : update_form.sourceData.registradosistemacte}}',
+		"ticket" = '{{update_form.fieldState.ticket.isVisible ? update_form.formData.ticket : update_form.sourceData.ticket}}'
+WHERE "idregistrotiempo" = {{data_table.selectedRow.idregistrotiempo}};

@@ -1,0 +1,813 @@
+{
+  "animateLoading": true,
+  "autoGenerateForm": true,
+  "backgroundColor": "#FFFFFF",
+  "borderColor": "#fff",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "0",
+  "bottomRow": 86,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "childStylesheet": {
+    "ARRAY": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "cellBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "cellBoxShadow": "none"
+    },
+    "CHECKBOX": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}"
+    },
+    "CURRENCY_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "DATEPICKER": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "EMAIL_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "MULTILINE_TEXT_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "MULTISELECT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "NUMBER_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "OBJECT": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "cellBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "cellBoxShadow": "none"
+    },
+    "PASSWORD_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "PHONE_NUMBER_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "RADIO_GROUP": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "boxShadow": "none"
+    },
+    "SELECT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    },
+    "SWITCH": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "boxShadow": "none"
+    },
+    "TEXT_INPUT": {
+      "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none"
+    }
+  },
+  "disabledWhenInvalid": true,
+  "displayName": "JSON Form",
+  "dynamicBindingPathList": [
+    {
+      "key": "schema.__root_schema__.defaultValue"
+    },
+    {
+      "key": "sourceData"
+    },
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "schema.__root_schema__.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.cellBorderRadius"
+    },
+    {
+      "key": "title"
+    },
+    {
+      "key": "resetButtonStyles.buttonColor"
+    },
+    {
+      "key": "resetButtonStyles.borderRadius"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "submitButtonStyles.borderRadius"
+    },
+    {
+      "key": "submitButtonStyles.buttonColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.nombre.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.nombre.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.nombre.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.razon_social.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.razon_social.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.razon_social.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.regimen_fiscal.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.regimen_fiscal.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.regimen_fiscal.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.cp.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.cp.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.cp.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.calle.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.calle.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.calle.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.noint.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.noint.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.noint.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.noext.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.noext.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.noext.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.colonia.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.colonia.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.colonia.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.ciudad.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.ciudad.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.ciudad.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.correo_notificaciones.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.correo_notificaciones.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.correo_notificaciones.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.correo_notificaciones_cc.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.correo_notificaciones_cc.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.correo_notificaciones_cc.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.correo_contadora.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.correo_contadora.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.correo_contadora.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.correo_contadora_cc.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.correo_contadora_cc.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.correo_contadora_cc.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.activo.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.activo.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.imp_iva.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.imp_iva.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.imp_iva.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.aplicar_imp_iva.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.aplicar_imp_iva.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.imp_ret_iva.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.imp_ret_iva.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.imp_ret_iva.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.aplicar_imp_ret_iva.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.aplicar_imp_ret_iva.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.imp_ret_isr.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.imp_ret_isr.borderRadius"
+    },
+    {
+      "key": "schema.__root_schema__.children.imp_ret_isr.accentColor"
+    },
+    {
+      "key": "schema.__root_schema__.children.aplicar_imp_ret_isr.defaultValue"
+    },
+    {
+      "key": "schema.__root_schema__.children.aplicar_imp_ret_isr.accentColor"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "schema.__root_schema__.children.date_of_birth.defaultValue"
+    },
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "onSubmit"
+    },
+    {
+      "key": "schema.__root_schema__.children.activo.defaultValue"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onSubmit"
+    }
+  ],
+  "fieldLimitExceeded": false,
+  "fixedFooter": true,
+  "hideCard": false,
+  "iconSVG": "/static/media/icon.6bacf7df.svg",
+  "isLoading": false,
+  "isVisible": "{{!!data_table_emisores.selectedRow.rfc}}",
+  "key": "h9l9ozr8op",
+  "labelTextSize": "0.875rem",
+  "leftColumn": 43,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "onSubmit": "{{UpdateQuery_emisores.run(() => SelectQuery_emisores.run(), (error) => showAlert(`Error while updating resource!\\n ${error}`,'error'))}}",
+  "parentColumnSpace": 16.3125,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "resetButtonLabel": "Reset",
+  "resetButtonStyles": {
+    "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+    "boxShadow": "none",
+    "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+    "buttonVariant": "SECONDARY"
+  },
+  "rightColumn": 64,
+  "schema": {
+    "__root_schema__": {
+      "accessor": "__root_schema__",
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "cellBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "cellBoxShadow": "none",
+      "children": {
+        "activo": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "activo",
+          "alignWidget": "LEFT",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "boolean",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.activo))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "fieldType": "Switch",
+          "identifier": "activo",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isVisible": true,
+          "label": "Activo",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "activo",
+          "position": 13,
+          "sourceData": true
+        },
+        "aplicar_imp_iva": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "aplicar_imp_iva",
+          "alignWidget": "LEFT",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": true,
+          "fieldType": "Switch",
+          "identifier": "aplicar_imp_iva",
+          "isCustomField": false,
+          "isDisabled": true,
+          "isRequired": true,
+          "isVisible": false,
+          "label": "Aplicar IVA",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "aplicar_imp_iva",
+          "position": 15
+        },
+        "aplicar_imp_ret_isr": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "aplicar_imp_ret_isr",
+          "alignWidget": "LEFT",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": false,
+          "fieldType": "Switch",
+          "identifier": "aplicar_imp_ret_isr",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isVisible": false,
+          "label": "Aplicar Retensión ISR",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "aplicar_imp_ret_isr",
+          "position": 19
+        },
+        "aplicar_imp_ret_iva": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "aplicar_imp_ret_iva",
+          "alignWidget": "LEFT",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": false,
+          "fieldType": "Switch",
+          "identifier": "aplicar_imp_ret_iva",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isVisible": false,
+          "label": "Aplicar Retensión IVA",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "aplicar_imp_ret_iva",
+          "position": 17
+        },
+        "calle": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "calle",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.calle))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "calle",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Calle",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "calle",
+          "position": 4,
+          "sourceData": " Puerto Altata"
+        },
+        "ciudad": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "ciudad",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.ciudad))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "ciudad",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Ciudad",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "ciudad",
+          "position": 8,
+          "sourceData": "Ecatepec Estado de México"
+        },
+        "colonia": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "colonia",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.colonia))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "colonia",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Colonia",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "colonia",
+          "position": 7,
+          "sourceData": "Jardines de Casanueva"
+        },
+        "correo_contadora": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "correo_contadora",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.correo_contadora))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "fieldType": "Email Input",
+          "iconAlign": "left",
+          "identifier": "correo_contadora",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Correo Contadora",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "correo_contadora",
+          "position": 11,
+          "sourceData": "karina.caballero@picasso.com.mx"
+        },
+        "correo_contadora_cc": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "correo_contadora_cc",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.correo_contadora_cc))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "correo_contadora_cc",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Correo Contadora Cc",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "correo_contadora_cc",
+          "position": 12,
+          "sourceData": ""
+        },
+        "correo_notificaciones": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "correo_notificaciones",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.correo_notificaciones))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "fieldType": "Email Input",
+          "iconAlign": "left",
+          "identifier": "correo_notificaciones",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Correo Notificaciones",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "correo_notificaciones",
+          "position": 9,
+          "sourceData": "cesar@picasso.com.mx"
+        },
+        "correo_notificaciones_cc": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "correo_notificaciones_cc",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.correo_notificaciones_cc))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "correo_notificaciones_cc",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Correo Notificaciones Cc",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "correo_notificaciones_cc",
+          "position": 10,
+          "sourceData": ""
+        },
+        "cp": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "cp",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.cp))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "cp",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Cp",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "cp",
+          "position": 3,
+          "sourceData": "55430"
+        },
+        "imp_iva": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "imp_iva",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.imp_iva))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "imp_iva",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": true,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "IVA %",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "imp_iva",
+          "position": 14
+        },
+        "imp_ret_isr": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "imp_ret_isr",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.imp_ret_isr))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "imp_ret_isr",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "Retensión ISR %",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "imp_ret_isr",
+          "position": 18
+        },
+        "imp_ret_iva": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "imp_ret_iva",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "null",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.imp_ret_iva))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "fieldType": "Number Input",
+          "iconAlign": "left",
+          "identifier": "imp_ret_iva",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": false,
+          "label": "Retensión IVA %",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "imp_ret_iva",
+          "position": 16
+        },
+        "noext": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "noext",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.noext))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "noext",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Noext",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "noext",
+          "position": 6,
+          "sourceData": ""
+        },
+        "noint": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "noint",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.noint))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "noint",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Noint",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "noint",
+          "position": 5,
+          "sourceData": "55"
+        },
+        "nombre": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "nombre",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.nombre))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "nombre",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Nombre",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "nombre",
+          "position": 0,
+          "sourceData": "PICASSOTS"
+        },
+        "razon_social": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "razon_social",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.razon_social))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "razon_social",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Razon Social",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "razon_social",
+          "position": 1,
+          "sourceData": "PICASSO TECH AND SERVICES"
+        },
+        "regimen_fiscal": {
+          "accentColor": "{{((sourceData, formData, fieldState) => ((appsmith.theme.colors.primaryColor)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "accessor": "regimen_fiscal",
+          "borderRadius": "{{((sourceData, formData, fieldState) => ((appsmith.theme.borderRadius.appBorderRadius)))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "boxShadow": "none",
+          "children": {},
+          "dataType": "string",
+          "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData.regimen_fiscal))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+          "fieldType": "Text Input",
+          "iconAlign": "left",
+          "identifier": "regimen_fiscal",
+          "isCustomField": false,
+          "isDisabled": false,
+          "isRequired": false,
+          "isSpellCheck": false,
+          "isVisible": true,
+          "label": "Regimen Fiscal",
+          "labelTextSize": "0.875rem",
+          "originalIdentifier": "regimen_fiscal",
+          "position": 2,
+          "sourceData": "Sociedad por Acciones Simplificada de Capital Variable o Régimen simplificado de confianza"
+        }
+      },
+      "dataType": "object",
+      "defaultValue": "{{((sourceData, formData, fieldState) => (sourceData))(update_form_emisores.sourceData, update_form_emisores.formData, update_form_emisores.fieldState)}}",
+      "fieldType": "Object",
+      "identifier": "__root_schema__",
+      "isCustomField": false,
+      "isDisabled": false,
+      "isRequired": false,
+      "isVisible": true,
+      "label": "",
+      "labelTextSize": "0.875rem",
+      "originalIdentifier": "__root_schema__",
+      "position": -1,
+      "sourceData": {
+        "col1": 5,
+        "col2": "skill B",
+        "col3": 9,
+        "col4": true
+      }
+    }
+  },
+  "scrollContents": true,
+  "showReset": true,
+  "sourceData": "{{_.omit(data_table_emisores.selectedRow, \"customColumn1\", \"__originalIndex__\", \"rfc\")}}",
+  "submitButtonLabel": "Update",
+  "submitButtonStyles": {
+    "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+    "boxShadow": "none",
+    "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+    "buttonVariant": "PRIMARY"
+  },
+  "title": "Update Row rfc: {{data_table_emisores.selectedRow.rfc}}",
+  "topRow": 0,
+  "type": "JSON_FORM_WIDGET",
+  "version": 1,
+  "widgetId": "y5cjzuxnb3",
+  "widgetName": "update_form_emisores"
+}

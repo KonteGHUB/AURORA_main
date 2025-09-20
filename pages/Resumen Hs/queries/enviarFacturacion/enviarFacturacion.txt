@@ -1,0 +1,4 @@
+{
+  "nombre_cliente": {{ data_table.triggeredRow.nombre_cliente }},
+  "mes_anio": "{{ data_table.triggeredRow["mesanio"] }}"
+}

@@ -1,0 +1,9 @@
+{
+  "idproyecto": "{{idproyecto_hito.text}}",
+  "hito_alcanzado": "{{inputDescHitoEditVoBo.text}}",
+  "monto": "{{currencyMontoVoBo.text}}",
+  "pm_correo": "{{inputParaVoBo.text}}",
+  "pm_nombre": "{{inputNombreHVoBo.text}}",
+  "correo_cc": "{{inputCCVoBo.text}}",
+  "texto_adicional": "{{InputObservacionesHitoVoBo.text}}"
+}

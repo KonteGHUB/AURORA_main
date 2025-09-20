@@ -1,0 +1,22 @@
+INSERT INTO public."registrotiempo" (
+	"idregistrotiempo",
+	"actividad",
+	"fecha",
+	"idproyecto",
+	"idconsultor",
+	"horas",
+	"mesaño",
+	"reportadocte",
+	"registradosistemacte",
+	"ticket")
+VALUES (
+	'{{insert_form.formData.idregistrotiempo}}',
+	'{{insert_form.formData.actividad}}',
+	'{{insert_form.formData.fecha}}',
+	'{{insert_form.formData.idproyecto}}',
+	'{{insert_form.formData.idconsultor}}',
+	'{{insert_form.formData.horas}}',
+	'{{insert_form.formData.mesaño}}',
+	'{{insert_form.formData.reportadocte}}',
+	'{{insert_form.formData.registradosistemacte}}',
+	'{{insert_form.formData.ticket}}');

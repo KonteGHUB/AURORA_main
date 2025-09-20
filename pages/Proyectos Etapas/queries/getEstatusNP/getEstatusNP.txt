@@ -1,0 +1,3 @@
+SELECT clave as value, descripcion as label FROM public."catalogo_estatus_proyecto"
+where tipo_proyecto = 'por_horas'
+order by orden

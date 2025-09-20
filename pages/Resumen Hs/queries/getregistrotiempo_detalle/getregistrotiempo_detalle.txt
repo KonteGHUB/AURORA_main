@@ -1,0 +1,11 @@
+SELECT * 
+FROM public."vista_registrotiempo_detalle"
+WHERE idpm = {{ selectPM.selectedOptionValue }}
+  AND mesanio = 
+    {{
+      radioFiltroMes.selectedOptionValue === "2" 
+        ? moment().format("YYYY|M") 
+        : moment().subtract(1, 'months').format("YYYY|M")
+    }}
+ORDER BY fecha DESC;
+

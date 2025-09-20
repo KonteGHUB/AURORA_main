@@ -1,0 +1,5 @@
+UPDATE public.facturas_cxc
+SET status='cancelada', 
+estatus_envio='cancelada', 
+comentarios='{{inputComentariosCancelacion.text}}'
+WHERE folio='{{inputFolioCancelar.text}}'

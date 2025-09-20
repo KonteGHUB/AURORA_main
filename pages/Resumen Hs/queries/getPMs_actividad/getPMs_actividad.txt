@@ -1,0 +1,4 @@
+select distinct pms.idpm, pms.nombre from vista_registrotiempo_extendido_50dias vred 
+join proyectos p on vred.idproyecto = p.idproyecto
+join pms on p.idpm = pms.idpm
+order by pms.nombre

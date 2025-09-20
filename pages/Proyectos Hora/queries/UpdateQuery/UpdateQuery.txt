@@ -1,0 +1,15 @@
+UPDATE public."proyectos" SET
+  "proyecto" = '{{update_form.fieldState.proyecto.isVisible ? update_form.formData.proyecto : update_form.sourceData.proyecto}}',
+  "idpm" = '{{ update_form.formData.idpm }}',
+  "estatus" = '{{update_form.fieldState.estatus.isVisible ? update_form.formData.estatus : update_form.sourceData.estatus}}',
+  "ceco" = '{{update_form.fieldState.ceco.isVisible ? update_form.formData.ceco : update_form.sourceData.ceco}}',
+  "clientefinal" = '{{update_form.fieldState.clientefinal.isVisible ? update_form.formData.clientefinal : update_form.sourceData.clientefinal}}',
+  "horascotizadas" = '{{update_form.fieldState.horascotizadas.isVisible ? update_form.formData.horascotizadas : update_form.sourceData.horascotizadas}}',
+  "costohora" = '{{update_form.fieldState.costohora.isVisible ? update_form.formData.costohora : update_form.sourceData.costohora}}',
+  "oc" = '{{update_form.fieldState.oc.isVisible ? update_form.formData.oc : update_form.sourceData.oc}}',
+  "fechaoc" = '{{update_form.fieldState.fechaoc.isVisible ? update_form.formData.fechaoc : update_form.sourceData.fechaoc}}',
+  "idcliente" = '{{update_form.fieldState.idcliente.isVisible ? update_form.formData.idcliente : update_form.sourceData.idcliente}}',
+  "tipo_cobro" = '{{update_form.fieldState.tipo_cobro.isVisible ? update_form.formData.tipo_cobro : update_form.sourceData.tipo_cobro}}',
+  "rfc_emisor" = '{{update_form.fieldState.rfc_emisor.isVisible ? update_form.formData.rfc_emisor : update_form.sourceData.rfc_emisor}}',
+	"kickoff" = '{{update_form.formData.kickoff}}'
+WHERE "idproyecto" = {{data_table.selectedRow.idproyecto}};

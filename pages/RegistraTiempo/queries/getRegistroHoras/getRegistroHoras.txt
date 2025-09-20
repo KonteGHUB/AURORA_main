@@ -1,0 +1,3 @@
+SELECT *
+FROM vista_registrotiempo
+/*WHERE idconsultor = {{ appsmith.URL.queryParams.idConsultor }};*/

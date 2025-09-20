@@ -1,0 +1,8 @@
+select 'Cotizado' as concpeto, p.subtotal  
+from proyectos p 
+where p.idproyecto = {{data_table.selectedRow.idproyecto}}
+union
+select 'Facturado' as concpeto, coalesce(sum(subtotal),0) as subtotal 
+from facturas_cxc fc 
+where fc.status <> 'cancelada' and fc.idproyecto = {{data_table.selectedRow.idproyecto}}
+

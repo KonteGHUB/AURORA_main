@@ -1,0 +1,13 @@
+UPDATE public."hitos_proyecto" SET
+  "descripcion" = '{{inputDescHitoEdit.text}}',
+  "fecha_planeada" = '{{ datepickerFechaPlaneadaEdit.formattedDate }}',
+  "fecha_real" = '{{(datepickerFechaRealEdit.formattedDate==''?null:datepickerFechaRealEdit.formattedDate)}}',
+	"estatus" = '{{select_estatusHitoEdit.selectedOptionValue}}',
+	"cantidad" = {{inputCantidadEdit.text}},
+	"unidadsat" = '{{inputUnidadSATEdit.text}}',
+	"productoservicio" = '{{inputClaveprodservSATEdit.text}}',
+  "monto" = '{{currencyMontoHitoEdit.value}}',
+  "costounitario" = {{currencyCostounitarioEdit.value}},
+  "observaciones" = '{{InputObservacionesHitoEdit.text}}'
+WHERE "idproyecto" = {{data_table.selectedRow.idproyecto}} AND
+      "numero_hito" = {{inputNumeroHitoCopy.text}};

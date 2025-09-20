@@ -1,0 +1,7 @@
+{
+  "folio": '{{tableFacturasxEnviar.selectedRow.folio}}',
+  "to": "{{InputCorreoToFactura.text}}",
+  "cc": "{{inputCorreoCCFActura.text}}",
+  "nombre_cxp": "{{InputNombreToFactura.text}}",
+  "marcar_enviado": {{switchMarcarEnviado.isSwitchedOn}}
+}

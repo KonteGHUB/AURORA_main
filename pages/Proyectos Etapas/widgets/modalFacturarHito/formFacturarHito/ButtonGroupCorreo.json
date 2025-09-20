@@ -1,0 +1,96 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 46,
+  "boxShadow": "none",
+  "buttonVariant": "PRIMARY",
+  "childStylesheet": {
+    "button": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    }
+  },
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "groupButtons.groupButton1.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButton2.buttonColor"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "groupButtons.groupButton1.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton2.onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "groupButtons.groupButton1.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton2.onClick"
+    }
+  ],
+  "groupButtons": {
+    "groupButton1": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+      "buttonType": "SIMPLE",
+      "disabledWhenInvalid": true,
+      "iconName": "envelope",
+      "id": "groupButton1",
+      "index": 0,
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "PM",
+      "menuItems": {},
+      "onClick": "{{ \n  getContactosProyecto.run(() => {\n    inputParaH.setValue(getContactosProyecto.data[0].correo_pm)\n\t\t\n\t\tinputNombreH.setValue(getContactosProyecto.data[0].nombre_pm)\n\t\t\n\t\tstoreValue(\"instruccionH\", \"V\");\n\t\t\n  }) \n}}",
+      "placement": "CENTER",
+      "widgetId": ""
+    },
+    "groupButton2": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+      "buttonType": "SIMPLE",
+      "disabledWhenInvalid": true,
+      "iconName": "envelope",
+      "id": "groupButton2",
+      "index": 1,
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "Contador",
+      "menuItems": {},
+      "onClick": "{{ \n  getContactosProyecto.run(() => {\n    inputParaH.setValue(getContactosProyecto.data[0].correo_contadora)\n\t\n\t\tinputNombreH.setValue(getContactosProyecto.data[0].nombre_contadora)\n\t\t\n\t\t\n\t\tstoreValue(\"instruccionH\", \"F\");\n\t\t\n  }) \n}}",
+      "placement": "CENTER",
+      "widgetId": ""
+    }
+  },
+  "isCanvas": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "ztczrmihqw",
+  "leftColumn": 34,
+  "minWidth": 450,
+  "mobileBottomRow": 66,
+  "mobileLeftColumn": 41,
+  "mobileRightColumn": 64,
+  "mobileTopRow": 62,
+  "needsErrorInfo": false,
+  "orientation": "horizontal",
+  "originalBottomRow": 46,
+  "originalTopRow": 42,
+  "parentColumnSpace": 16.45263671875,
+  "parentId": "wxvrfwru3u",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 53,
+  "topRow": 42,
+  "type": "BUTTON_GROUP_WIDGET",
+  "version": 1,
+  "widgetId": "qauwmxdec1",
+  "widgetName": "ButtonGroupCorreo"
+}

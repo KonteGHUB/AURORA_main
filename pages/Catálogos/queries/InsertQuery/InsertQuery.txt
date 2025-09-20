@@ -1,0 +1,12 @@
+INSERT INTO public."catalogo_estatus_proyecto" (
+	"clave",
+	"descripcion",
+	"orden",
+	"activo",
+  "tipo_proyecto")
+VALUES (
+	'{{insert_form.formData.clave}}',
+	'{{insert_form.formData.descripcion}}',
+	'{{insert_form.formData.orden}}',
+	'{{insert_form.formData.activo}}',
+   '{{insert_form.formData.selectTipoProyecto}}');

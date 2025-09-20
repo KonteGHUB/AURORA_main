@@ -1,0 +1,6 @@
+select distinct p.idpm,
+pms.nombre
+from facturas_cxc f
+inner join proyectos p on f.idproyecto = p.idproyecto
+inner join pms on p.idpm = pms.idpm
+where estatus_envio = 'pendiente'

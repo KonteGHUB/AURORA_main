@@ -1,0 +1,12 @@
+SELECT
+  *
+FROM
+  public.hitos_proyecto
+WHERE
+  "nombre" ilike '%{{TableHitos.searchText}}%' and idproyecto = {{data_table.selectedRow.idproyecto}}
+ORDER BY
+  "{{TableHitos.sortOrder.column || 'idproyecto'}}" {{TableHitos.sortOrder.order !== "desc" ? "" : "DESC"}}
+LIMIT
+  {{TableHitos.pageSize}}
+OFFSET
+  {{TableHitos.pageOffset}}

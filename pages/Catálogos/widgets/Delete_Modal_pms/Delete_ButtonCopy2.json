@@ -1,0 +1,38 @@
+{
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 21,
+  "boxShadow": "none",
+  "buttonColor": "#DD4B34",
+  "buttonVariant": "PRIMARY",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "isDefaultClickDisabled": true,
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": "true",
+  "labelTextSize": "0.875rem",
+  "leftColumn": 46,
+  "onClick": "DeleteQuery_pms.run(\n  () => {\n    showAlert(\"Registro eliminado correctamente\", \"success\");\n    SelectQuery_pms.run(); // refresca la tabla\n    closeModal('Delete_Modal_pms');\n  },\n  (error) => {\n    const mensaje =\n      error?.response?.data?.error ||\n      error?.message ||\n      \"Error desconocido al eliminar.\";\n\n    if (mensaje.includes(\"foreign key\")) {\n      showAlert(\"No se puede eliminar: este PM está asignado a uno o más proyectos.\", \"error\");\n    } else {\n      showAlert(\"Error al eliminar: \" + mensaje, \"error\");\n    }\n  }\n);\n",
+  "parentId": "xe8dbta0pe",
+  "recaptchaType": "V3",
+  "rightColumn": 64,
+  "text": "Confirmar",
+  "topRow": 17,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "1pcvwdx821",
+  "widgetName": "Delete_ButtonCopy2"
+}

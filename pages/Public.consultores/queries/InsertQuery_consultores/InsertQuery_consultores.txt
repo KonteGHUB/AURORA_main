@@ -1,0 +1,22 @@
+INSERT INTO public."consultores" (
+	"idconsultor",
+	"consultor",
+	"CorreoEmisor",
+	"telegram_chat_id",
+	"telegram_ultimomensaje",
+	"NombreConsultor",
+	"correoCliente",
+	"regimenfiscal",
+	"rfc",
+	"activo")
+VALUES (
+	'{{insert_form_consultor.formData.idConsultornext}}',
+	'{{insert_form_consultor.formData.consultor}}',
+	'{{insert_form_consultor.formData.correoEmisor}}',
+	'{{insert_form_consultor.formData.telegram_chat_id}}',
+	'{{insert_form_consultor.formData.telegram_ultimomensaje}}',
+	'{{insert_form_consultor.formData.NombreConsultor}}',
+	'{{insert_form_consultor.formData.correoCliente}}',
+	'{{insert_form_consultor.formData.regimenFiscal}}',
+	'{{insert_form_consultor.formData.rfc}}',
+	'{{insert_form_consultor.formData.activo}}');

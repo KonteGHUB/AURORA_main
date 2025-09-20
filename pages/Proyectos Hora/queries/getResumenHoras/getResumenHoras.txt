@@ -1,0 +1,13 @@
+select 
+  horascotizadas, 
+  horasconsumidas, 
+  round((horasconsumidas::numeric / nullif(horascotizadas,0)) * 100, 2) as porcentaje
+from (
+  select
+    p.horascotizadas,
+    coalesce(sum(r.horas),0) as horasconsumidas
+  from proyectos p
+  left join registrotiempo r on r.idproyecto = p.idproyecto
+  where p.idproyecto = {{data_table.selectedRow.idproyecto}}
+  group by p.horascotizadas
+) as resumen;

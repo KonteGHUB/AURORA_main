@@ -1,0 +1,6 @@
+select TO_CHAR(p.subtotal , 'FM$999,999,999.00') as cotizado, TO_CHAR(coalesce(sum(fc.subtotal), 0) , 'FM$999,999,999.00')  as facturado, TO_CHAR(p.subtotal- coalesce(sum(fc.subtotal), 0) , 'FM$999,999,999.00') as porfacturar
+from proyectos p  
+left outer join facturas_cxc fc on fc.idproyecto = p.idproyecto and fc.status <> 'cancelada'
+where p.idproyecto = {{idproyecto_hito.text}} 
+group by p.subtotal
+

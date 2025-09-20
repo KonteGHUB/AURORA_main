@@ -1,0 +1,5 @@
+UPDATE public."catalogo_estatus_proyecto" SET
+		"descripcion" = '{{update_form.fieldState.descripcion.isVisible ? update_form.formData.descripcion : update_form.sourceData.descripcion}}',
+    "orden" = '{{update_form.fieldState.orden.isVisible ? update_form.formData.orden : update_form.sourceData.orden}}',
+		"activo" = '{{update_form.fieldState.activo.isVisible ? update_form.formData.activo : update_form.sourceData.activo}}'
+WHERE "clave" = {{data_table.selectedRow.clave}};

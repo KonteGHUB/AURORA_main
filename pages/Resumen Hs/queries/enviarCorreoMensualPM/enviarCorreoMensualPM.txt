@@ -1,0 +1,8 @@
+{
+  "nombreCliente": "{{TableDetalleRegTpo.selectedRow.nombre_cliente}}",
+  "nombrePM": "{{TableDetalleRegTpo.selectedRow.nombre_pm}}",
+  "idpm": "{{TableDetalleRegTpo.selectedRow.idpm}}",
+  "correoTo": "{{inputCorreoTo.text}}",
+  "correoCC": "{{inputCorreoCC.text}}",
+  "mes_anio": "{{TableDetalleRegTpo.selectedRow.mesanio}}"
+}

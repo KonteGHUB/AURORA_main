@@ -1,0 +1,5 @@
+SELECT * FROM public."vista_pms"
+WHERE "nombre" ilike '%{{data_table_pms.searchText || ""}}%'
+ORDER BY "{{data_table_pms.sortOrder.column || 'idpm'}}" {{data_table_pms.sortOrder.order || 'ASC'}}
+LIMIT {{data_table_pms.pageSize}}
+OFFSET {{(data_table_pms.pageNo - 1) * data_table_pms.pageSize}};

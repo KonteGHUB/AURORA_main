@@ -1,0 +1,32 @@
+INSERT INTO public."proyectos" (
+	"idproyecto",
+	"proyecto",
+	"idpm",
+	"estatus",
+	"ceco",
+	"clientefinal",
+	"horascotizadas",
+	"costohora",
+	"oc",
+	"fechaoc",
+	"subtotal",
+	"idcliente",
+	"tipo_cobro",
+	"rfc_emisor"
+)
+VALUES (
+	'{{input_idproyecto.text }}',
+	'{{input_proyecto.text}}',
+	'{{Select_PM.selectedOptionValue}}',
+	'{{select_estatus.selectedOptionValue}}',
+	'{{input_ceco.text}}',
+	'{{input_clientefinal.text}}',
+	'{{input_horascotizadas.text}}',
+	'{{input_costohora.value}}',
+	'{{input_oc.text}}',
+	'{{dp_fechaoc.selectedDate}}',
+	'{{input_horascotizadas.text * input_costohora.value}}',
+	'{{select_idcliente.selectedOptionValue}}',
+	'{{select_tipo_cobro.selectedOptionValue}}',
+	'{{select_rfc_emisor.selectedOptionValue}}'
+);

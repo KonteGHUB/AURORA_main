@@ -1,0 +1,6 @@
+select cliente, folio, vfs.descripcion,
+vfs.fecha_emision, vfs.fecha_envio, vfs.total , oc, vfs.vobo_pm, vfs.fecha_planeada_pago, 
+vfs.correo_pago , vfs.correo_pago_cc, vfs.nombre_persona_pago
+from vista_facturas_seguimiento vfs 
+where vfs.status <> 'pagado' and cliente = {{selectCliente.selectedOptionValue}}
+order by folio

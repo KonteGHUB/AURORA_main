@@ -1,0 +1,6 @@
+SELECT *
+FROM public.vista_registrotiempo_extendido_50dias
+ORDER BY fecha DESC
+LIMIT {{ PageSizeSlider.value }}
+OFFSET {{ (RegistroHorasTable.pageNo - 1) * PageSizeSlider.value }}
+

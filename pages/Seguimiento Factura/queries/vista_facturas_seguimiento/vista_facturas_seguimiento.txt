@@ -1,0 +1,1 @@
+SELECT * FROM public."vista_facturas_seguimiento" order by folio desc

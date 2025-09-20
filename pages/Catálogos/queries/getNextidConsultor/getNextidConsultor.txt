@@ -1,0 +1,1 @@
+select max(idconsultor)+1 as nextid from consultores c  

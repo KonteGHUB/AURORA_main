@@ -1,0 +1,62 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "bottomRow": 35,
+  "defaultValue": "4",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "5t0642bqp6",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Horas",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 8,
+  "leftColumn": 2,
+  "marks": [
+    {
+      "label": "25%",
+      "value": 25
+    },
+    {
+      "label": "50%",
+      "value": 50
+    },
+    {
+      "label": "75%",
+      "value": 75
+    }
+  ],
+  "max": "24",
+  "min": "1",
+  "mobileBottomRow": 57,
+  "mobileLeftColumn": 1,
+  "mobileRightColumn": 41,
+  "mobileTopRow": 49,
+  "needsErrorInfo": false,
+  "originalBottomRow": 35,
+  "originalTopRow": 28,
+  "parentColumnSpace": 19.8125,
+  "parentId": "ejjaatk60j",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 53,
+  "shouldScroll": false,
+  "shouldTruncate": false,
+  "showMarksLabel": true,
+  "sliderSize": "m",
+  "step": "1",
+  "tooltipAlwaysOn": false,
+  "topRow": 28,
+  "type": "NUMBER_SLIDER_WIDGET",
+  "version": 1,
+  "widgetId": "iw8lqsyvlq",
+  "widgetName": "HorasSlider"
+}

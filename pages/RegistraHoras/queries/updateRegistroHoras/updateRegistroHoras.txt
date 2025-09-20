@@ -1,0 +1,12 @@
+UPDATE registrotiempo
+SET
+  fecha = {{ moment.tz(ModalFechaInput.selectedDate, "America/Mexico_City").format("YYYY-MM-DD") + " 00:00:00" }},
+  idproyecto = {{ ModalProyectoSelect.selectedOptionValue }},
+  idconsultor = {{ ModalConsultorSelect.selectedOptionValue }},
+  actividad = '{{ ModalActividadInput.text }}',
+  ticket = '{{ ModalTicketInput.text }}',
+  horas = {{ ModalHorasSlider.value }},
+  reportadocte = {{ ModalReportadoClienteSwitch.isSwitchedOn }},
+  registradosistemacte = {{ ModalReportadoSisClienteSwitch.isSwitchedOn }}
+WHERE
+  idregistrotiempo = {{ RegistroHorasTable.selectedRow.idregistrotiempo }}

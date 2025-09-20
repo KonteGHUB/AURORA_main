@@ -1,0 +1,2 @@
+DELETE FROM public."catalogo_estatus_proyecto"
+  WHERE "clave" = {{data_table.triggeredRow.clave}};

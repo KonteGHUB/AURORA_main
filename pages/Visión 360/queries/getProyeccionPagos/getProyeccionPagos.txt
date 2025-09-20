@@ -1,0 +1,20 @@
+SELECT 
+  CASE 
+    WHEN fecha_planeada_pago IS NULL THEN 'ND'
+    ELSE to_char(fecha_planeada_pago, 'Mon') || '|' || to_char(fecha_planeada_pago, 'YYYY')
+  END AS mesanio,
+  EXTRACT(YEAR FROM fecha_planeada_pago) AS anio,
+  EXTRACT(MONTH FROM fecha_planeada_pago) AS mes,
+  SUM(subtotal) AS sum_subtotal
+FROM public."facturas_cxc"
+WHERE status NOT IN ('cancelada','pagado') 
+GROUP BY 
+  CASE 
+    WHEN fecha_planeada_pago IS NULL THEN 'ND'
+    ELSE to_char(fecha_planeada_pago, 'Mon') || '|' || to_char(fecha_planeada_pago, 'YYYY')
+  END,
+  EXTRACT(YEAR FROM fecha_planeada_pago),
+  EXTRACT(MONTH FROM fecha_planeada_pago)
+ORDER BY 
+  anio NULLS LAST,
+  mes NULLS LAST;

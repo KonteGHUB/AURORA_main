@@ -1,0 +1,28 @@
+INSERT INTO public."hitos_proyecto" (
+	"idproyecto",
+	"numero_hito",
+	"nombre",
+	"descripcion",
+	"fecha_planeada",
+	"fecha_real",
+	"estatus",
+	"cantidad",
+	"unidadsat",
+	"productoservicio",
+	"costounitario",
+	"observaciones"
+)
+VALUES (
+	'{{data_table.selectedRow.idproyecto}}',
+	'{{inputNumeroHito.text}}',
+	'{{selectNombreHito.selectedOptionValue}}',
+	'{{inputDescHito.text}}',
+	'{{datepickerFechaPlaneada.formattedDate}}',
+	'{{datepickerFechaReal.formattedDate}}',
+	'{{select_estatusHito.selectedOptionValue}}',
+	{{inputcantidadHito.text}},
+	'{{inputunidadsatHito.text}}',
+	'{{inputproductoservicioHito.text}}',
+	'{{currencycostounitarioHito.value}}',
+	'{{InputObservacionesHito.text}}'
+);

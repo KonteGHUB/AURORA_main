@@ -1,0 +1,184 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 51,
+  "boxShadow": "none",
+  "buttonVariant": "PRIMARY",
+  "childStylesheet": {
+    "button": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    }
+  },
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "groupButtons.groupButton2.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonca18vluv0c.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonmjj5342yds.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtondf6m2ytfh4.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtonca18vluv0c.isDisabled"
+    },
+    {
+      "key": "groupButtons.groupButtonmjj5342yds.isDisabled"
+    },
+    {
+      "key": "groupButtons.groupButtondf6m2ytfh4.isDisabled"
+    },
+    {
+      "key": "groupButtons.groupButtoni4qkt2e9oz.buttonColor"
+    },
+    {
+      "key": "groupButtons.groupButtoni4qkt2e9oz.isDisabled"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "groupButtons.groupButtonca18vluv0c.isDisabled"
+    },
+    {
+      "key": "groupButtons.groupButtonmjj5342yds.isDisabled"
+    },
+    {
+      "key": "groupButtons.groupButtondf6m2ytfh4.isDisabled"
+    },
+    {
+      "key": "groupButtons.groupButtoni4qkt2e9oz.isDisabled"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "groupButtons.groupButton2.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonca18vluv0c.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonmjj5342yds.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtondf6m2ytfh4.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtoni4qkt2e9oz.onClick"
+    }
+  ],
+  "groupButtons": {
+    "groupButton2": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+      "buttonType": "SIMPLE",
+      "disabledWhenInvalid": false,
+      "iconName": "add",
+      "id": "groupButton2",
+      "index": 0,
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "Agregar",
+      "menuItems": {},
+      "onClick": "{{showModal(modalInsertHito.name);\ngetCatalogoHitos.run();\ngetNextHito.run()}}",
+      "placement": "CENTER",
+      "widgetId": ""
+    },
+    "groupButtonca18vluv0c": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+      "buttonType": "SIMPLE",
+      "iconName": "edit",
+      "id": "groupButtonca18vluv0c",
+      "index": 1,
+      "isDisabled": "{{ TableHitos.selectedRowIndex == -1 || inputFacturas.text == '0'}}",
+      "isSeparator": false,
+      "isVisible": true,
+      "itemType": "BUTTON",
+      "label": "Editar",
+      "menuItems": {},
+      "onClick": "{{showModal(modalEditHito.name);}}",
+      "placement": "CENTER",
+      "variant": "filled",
+      "widgetId": "ixfvh8488c"
+    },
+    "groupButtondf6m2ytfh4": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+      "buttonType": "SIMPLE",
+      "iconName": "document-share",
+      "id": "groupButtondf6m2ytfh4",
+      "index": 4,
+      "isDisabled": "{{ TableHitos.selectedRowIndex == -1 || inputFacturas.text == '0'}}",
+      "isSeparator": false,
+      "isVisible": true,
+      "itemType": "BUTTON",
+      "label": "Facturar",
+      "menuItems": {},
+      "onClick": "{{showModal(modalSolicitarFacturacion.name);}}",
+      "placement": "CENTER",
+      "variant": "filled",
+      "widgetId": "8r3sml1i7m"
+    },
+    "groupButtoni4qkt2e9oz": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+      "buttonType": "SIMPLE",
+      "iconName": "tick",
+      "id": "groupButtoni4qkt2e9oz",
+      "index": 3,
+      "isDisabled": "{{ TableHitos.selectedRowIndex == -1 || inputFacturas.text == '0'}}",
+      "isSeparator": false,
+      "isVisible": true,
+      "itemType": "BUTTON",
+      "label": "VoBo",
+      "menuItems": {},
+      "onClick": "{{getContactosProyecto.run();\nshowModal(modalSolicitarVoBoHito.name);}}",
+      "placement": "CENTER",
+      "variant": "filled",
+      "widgetId": "hh8hm0q5nh"
+    },
+    "groupButtonmjj5342yds": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+      "buttonType": "SIMPLE",
+      "iconName": "trash",
+      "id": "groupButtonmjj5342yds",
+      "index": 2,
+      "isDisabled": "{{ TableHitos.selectedRowIndex == -1 || inputFacturas.text == '0'}}",
+      "isSeparator": false,
+      "isVisible": true,
+      "itemType": "BUTTON",
+      "label": "Eliminar",
+      "menuItems": {},
+      "onClick": "{{showModal(Delete_Hito_Modal.name);}}",
+      "placement": "CENTER",
+      "variant": "filled",
+      "widgetId": "idy8h78un1"
+    }
+  },
+  "isCanvas": false,
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "znf03puqxi",
+  "leftColumn": 25,
+  "minWidth": 450,
+  "mobileBottomRow": 48,
+  "mobileLeftColumn": 1,
+  "mobileRightColumn": 25,
+  "mobileTopRow": 44,
+  "needsErrorInfo": false,
+  "orientation": "horizontal",
+  "parentColumnSpace": 12.580078125,
+  "parentId": "59rw5mx0bq",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 63,
+  "topRow": 47,
+  "type": "BUTTON_GROUP_WIDGET",
+  "version": 1,
+  "widgetId": "mj94h7u39f",
+  "widgetName": "btnHitos"
+}

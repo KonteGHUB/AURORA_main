@@ -1,0 +1,1 @@
+SELECT clave as value, descripcion as label FROM public."catalogo_estatus_proyecto" order by orden

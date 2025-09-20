@@ -1,0 +1,1 @@
+SELECT idproyecto, proyecto FROM public."proyectos" order by idproyecto DESC

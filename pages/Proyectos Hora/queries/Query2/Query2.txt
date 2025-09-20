@@ -1,0 +1,1 @@
+SELECT * FROM public."catalogo_estatus_proyecto" LIMIT 10;

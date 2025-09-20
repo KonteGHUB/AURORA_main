@@ -1,0 +1,5 @@
+SELECT * FROM public."consultores"
+WHERE "consultor" ilike '%{{data_table_consultores.searchText || ""}}%'
+ORDER BY "{{data_table_consultores.sortOrder.column || 'idconsultor'}}" {{data_table_consultores.sortOrder.order || 'ASC'}}
+LIMIT {{data_table_consultores.pageSize}}
+OFFSET {{(data_table_consultores.pageNo - 1) * data_table_consultores.pageSize}};

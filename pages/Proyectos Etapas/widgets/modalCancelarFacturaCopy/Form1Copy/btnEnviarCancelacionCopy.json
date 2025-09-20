@@ -1,0 +1,52 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 32,
+  "boxShadow": "none",
+  "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "buttonVariant": "PRIMARY",
+  "disabledWhenInvalid": true,
+  "dynamicBindingPathList": [
+    {
+      "key": "buttonColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "iconAlign": "left",
+  "iconName": "send-message",
+  "isDefaultClickDisabled": true,
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "fzxltjborn",
+  "leftColumn": 36,
+  "minWidth": 120,
+  "mobileBottomRow": 37,
+  "mobileLeftColumn": 46,
+  "mobileRightColumn": 62,
+  "mobileTopRow": 33,
+  "needsErrorInfo": false,
+  "onClick": "{{enviarCancelacionFactura.run().then(() => {\n  showAlert('Solicitud enviada con éxito, cancelando en sistem...', 'success');\n  updateCancelaFactura.run();\n  vista_facturas_seguimiento.run();\n  closeModal(modalCancelarFacturaCopy.name);\n}).catch(() => {\n  showAlert('Error al enviar cancelación:' + Error(), 'error');\n});}}",
+  "originalBottomRow": 32,
+  "originalTopRow": 28,
+  "parentId": "kwgqxj4ocf",
+  "placement": "CENTER",
+  "recaptchaType": "V3",
+  "renderMode": "CANVAS",
+  "resetFormOnClick": true,
+  "responsiveBehavior": "hug",
+  "rightColumn": 47,
+  "text": "Enviar",
+  "topRow": 28,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "v3m824zd38",
+  "widgetName": "btnEnviarCancelacionCopy"
+}

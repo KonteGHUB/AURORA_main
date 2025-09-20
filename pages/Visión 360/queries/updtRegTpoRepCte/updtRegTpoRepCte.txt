@@ -1,0 +1,3 @@
+UPDATE registrotiempo
+SET reportadocte = TRUE
+WHERE idregistrotiempo = {{ this.params.currentId }};

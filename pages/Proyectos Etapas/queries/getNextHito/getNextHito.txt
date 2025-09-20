@@ -1,0 +1,1 @@
+select count(idproyecto)+1 as nextHito from hitos_proyecto where idproyecto = {{data_table.selectedRow.idproyecto}}

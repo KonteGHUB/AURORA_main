@@ -1,0 +1,68 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 14,
+  "boxShadow": "none",
+  "defaultOptionValue": "{{ ((options, serverSideFiltering) => (  RegistroHorasTable.selectedRow.idconsultor ))(ModalConsultorSelect.options, ModalConsultorSelect.serverSideFiltering) }}",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "sourceData"
+    },
+    {
+      "key": "defaultOptionValue"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": true,
+  "isVisible": true,
+  "key": "gs73lei1xu",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Consultor",
+  "labelTextSize": "0.875rem",
+  "labelTooltip": "Seleccionar Consultor",
+  "labelWidth": 5,
+  "leftColumn": 21,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 25,
+  "mobileLeftColumn": 2,
+  "mobileRightColumn": 22,
+  "mobileTopRow": 18,
+  "needsErrorInfo": false,
+  "optionLabel": "consultor",
+  "optionValue": "idconsultor",
+  "originalBottomRow": 41,
+  "originalTopRow": 34,
+  "parentColumnSpace": 7.1171875,
+  "parentId": "0wi7jkvfm2",
+  "parentRowSpace": 10,
+  "placeholderText": "Seleccionar un consultor",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 42,
+  "serverSideFiltering": false,
+  "sourceData": "{{getConsultores.data}}",
+  "topRow": 7,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "5f2i3o127v",
+  "widgetName": "ModalConsultorSelect"
+}

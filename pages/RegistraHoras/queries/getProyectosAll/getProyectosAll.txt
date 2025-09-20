@@ -1,0 +1,2 @@
+SELECT idproyecto, proyecto|| ' - ' || upper(estatus) as dsProyecto 
+FROM proyectos ORDER BY proyecto;

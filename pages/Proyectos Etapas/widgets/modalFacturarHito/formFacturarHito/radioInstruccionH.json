@@ -1,0 +1,60 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "alignment": "left",
+  "animateLoading": true,
+  "bottomRow": 46,
+  "boxShadow": "none",
+  "defaultOptionValue": "{{ appsmith.store.instruccionH }}",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "defaultOptionValue"
+    }
+  ],
+  "dynamicHeight": "AUTO_HEIGHT",
+  "dynamicTriggerPathList": [],
+  "flexVerticalAlignment": "start",
+  "isDisabled": false,
+  "isInline": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "fk8gdo07m5",
+  "label": "Instrucción",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 1,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "mobileBottomRow": 67,
+  "mobileLeftColumn": 27,
+  "mobileRightColumn": 47,
+  "mobileTopRow": 61,
+  "needsErrorInfo": false,
+  "options": [
+    {
+      "label": "VoBo",
+      "value": "V"
+    },
+    {
+      "label": "Facturar",
+      "value": "F"
+    }
+  ],
+  "originalBottomRow": 46,
+  "originalTopRow": 40,
+  "parentColumnSpace": 16.45263671875,
+  "parentId": "wxvrfwru3u",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 24,
+  "topRow": 40,
+  "type": "RADIO_GROUP_WIDGET",
+  "version": 1,
+  "widgetId": "8usnrgibdp",
+  "widgetName": "radioInstruccionH"
+}

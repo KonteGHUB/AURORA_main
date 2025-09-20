@@ -1,0 +1,4 @@
+{
+  "fecha_pagada": "{{datepickerPagada.selectedDate}}",
+  "correo_to": "{{inputToContadora.text}}"
+}

@@ -1,0 +1,5 @@
+SELECT vista_registrotiempo_detalle.mesanio,
+    sum(vista_registrotiempo_detalle.horas) AS suma_horas
+   FROM vista_registrotiempo_detalle
+  GROUP BY vista_registrotiempo_detalle.mesanio
+  ORDER BY vista_registrotiempo_detalle.mesanio desc limit 6

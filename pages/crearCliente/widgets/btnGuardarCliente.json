@@ -1,0 +1,57 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 63,
+  "boxShadow": "none",
+  "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "buttonVariant": "PRIMARY",
+  "disabledWhenInvalid": false,
+  "dynamicBindingPathList": [
+    {
+      "key": "buttonColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "isDefaultClickDisabled": true,
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "axg808fytg",
+  "leftColumn": 1,
+  "minWidth": 120,
+  "mobileBottomRow": 63,
+  "mobileLeftColumn": 1,
+  "mobileRightColumn": 17,
+  "mobileTopRow": 59,
+  "needsErrorInfo": false,
+  "onClick": "qCrearCliente.run()\n  .then(() => {\n    showAlert(\"Cliente guardado con éxito\", \"success\");\n    \n    return qGetNextIdCliente.run(); // ⚠️ Importante: obtener nuevo consecutivo\n  })\n  .then(() => {\n    // Limpiar campos y asignar nuevo ID\n    inputIdCliente.setValue(qGetNextIdCliente.data.value.seq);\n    inputCliente.setValue(\"\");\n    inputRFC.setValue(\"\");\n    inputCP.setValue(\"\");\n    inputCalle.setValue(\"\");\n    inputColonia.setValue(\"\");\n    inputMunicipio.setValue(\"\");\n    inputEstado.setValue(\"\");\n    inputPais.setValue(\"\");\n    inputRegimen.setValue(\"\");\n    inputUsoCFDI.setValue(\"\");\n  })\n  .catch((error) => {\n    showAlert(\"Error al guardar cliente: \" + error.message, \"error\");\n  });",
+  "originalBottomRow": 63,
+  "originalTopRow": 59,
+  "parentColumnSpace": 9.96875,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "placement": "CENTER",
+  "recaptchaType": "V3",
+  "renderMode": "CANVAS",
+  "resetFormOnClick": true,
+  "responsiveBehavior": "hug",
+  "rightColumn": 17,
+  "text": "Guardar",
+  "topRow": 59,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "i4z9ffmd3f",
+  "widgetName": "btnGuardarCliente"
+}

@@ -1,0 +1,4 @@
+select h.clave as value, h.descripcion as label 
+from catalogo_estatus_proyecto h
+where h.tipo_proyecto = 'por_hitos'
+order by h.orden 

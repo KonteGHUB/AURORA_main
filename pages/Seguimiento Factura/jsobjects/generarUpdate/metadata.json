@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "682e6496009320208ae504dd_57387bf7-dd57-4405-9065-9b441cf7fd7a",
+  "id": "Seguimiento Factura_generarUpdate",
+  "unpublishedCollection": {
+    "name": "generarUpdate",
+    "pageId": "Seguimiento Factura",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

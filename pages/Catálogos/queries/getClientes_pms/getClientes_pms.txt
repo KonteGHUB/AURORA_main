@@ -1,0 +1,1 @@
+SELECT idcliente, cliente FROM public."clientes"

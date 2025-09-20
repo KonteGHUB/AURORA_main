@@ -1,0 +1,5 @@
+UPDATE public."pms" SET
+		"nombre" = '{{update_form_pms.fieldState.nombre.isVisible ? update_form_pms.formData.nombre : update_form_pms.sourceData.nombre}}',
+		"idcliente" = '{{ update_form_pms.formData.idCliente }}',
+		"correo" = '{{update_form_pms.fieldState.correo.isVisible ? update_form_pms.formData.correo : update_form_pms.sourceData.correo}}'
+WHERE "idpm" = {{data_table_pms.selectedRow.idpm}};

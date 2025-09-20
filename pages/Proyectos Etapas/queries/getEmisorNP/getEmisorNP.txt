@@ -1,0 +1,1 @@
+SELECT nombre as label, rfc as value FROM public."emisores" order by nombre desc;

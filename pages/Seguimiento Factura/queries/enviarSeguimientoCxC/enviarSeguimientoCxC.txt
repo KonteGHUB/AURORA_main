@@ -1,0 +1,7 @@
+{
+  "nombre_cliente": "{{tableCxC.selectedRow.cliente}}",
+  "to": "{{InputCorreoTo.text}}",
+  "cc": "{{inputCorreoCC.text}}",
+  "nombre_to": "{{InputNombreTo.text}}",
+	"text_adicional": "{{inputTextoAdicional.text}}"
+}

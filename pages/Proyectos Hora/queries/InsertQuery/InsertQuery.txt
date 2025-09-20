@@ -1,0 +1,30 @@
+INSERT INTO public."proyectos" (
+	"idproyecto",
+	"proyecto",
+	"idpm",
+	"estatus",
+	"ceco",
+	"clientefinal",
+	"horascotizadas",
+	"costohora",
+	"oc",
+	"fechaoc",
+	"subtotal",
+	"idcliente",
+	"tipo_cobro"
+)
+VALUES (
+	'{{insert_form.formData.idproyecto}}',
+	'{{insert_form.formData.proyecto}}',
+	'{{insert_form.formData.idpm}}',
+	'{{insert_form.formData.estatus}}',
+	'{{insert_form.formData.ceco}}',
+	'{{insert_form.formData.clientefinal}}',
+	'{{insert_form.formData.horascotizadas}}',
+	'{{insert_form.formData.costohora}}',
+	'{{insert_form.formData.oc}}',
+	'{{insert_form.formData.fechaoc}}',
+	'{{insert_form.formData.subtotal}}',
+	'{{insert_form.formData.idcliente}}',
+	'{{insert_form.formData.tipo_cobro}}'
+);

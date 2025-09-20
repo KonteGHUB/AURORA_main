@@ -1,0 +1,4 @@
+select e.nombre_contadora, e.correo_contadora, e.correo_notificaciones_cc , e.rfc
+from proyectos p 
+join emisores e on e.rfc = p.rfc_emisor
+where p.idproyecto  = {{Table1.selectedRow.idproyecto}}

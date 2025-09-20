@@ -1,0 +1,19 @@
+UPDATE public."clientes" SET
+		"cliente" = '{{update_form.fieldState.cliente.isVisible ? update_form.formData.cliente : update_form.sourceData.cliente}}',
+		"fecha" = '{{update_form.fieldState.fecha.isVisible ? update_form.formData.fecha : update_form.sourceData.fecha}}',
+    "rfc" = '{{update_form.fieldState.rfc.isVisible ? update_form.formData.rfc : update_form.sourceData.rfc}}',
+		"cp" = '{{update_form.fieldState.cp.isVisible ? update_form.formData.cp : update_form.sourceData.cp}}',
+		"calle" = '{{update_form.fieldState.calle.isVisible ? update_form.formData.calle : update_form.sourceData.calle}}',
+		"colonia" = '{{update_form.fieldState.colonia.isVisible ? update_form.formData.colonia : update_form.sourceData.colonia}}',
+		"municipio" = '{{update_form.fieldState.municipio.isVisible ? update_form.formData.municipio : update_form.sourceData.municipio}}',
+		"estado" = '{{update_form.fieldState.estado.isVisible ? update_form.formData.estado : update_form.sourceData.estado}}',
+		"pais" = '{{update_form.fieldState.pais.isVisible ? update_form.formData.pais : update_form.sourceData.pais}}',
+		"regimen" = '{{update_form.fieldState.regimen.isVisible ? update_form.formData.regimen : update_form.sourceData.regimen}}',
+		"usocfdi" = '{{update_form.fieldState.usocfdi.isVisible ? update_form.formData.usocfdi : update_form.sourceData.usocfdi}}',
+		"correo_pago" = '{{update_form.fieldState.correo_pago.isVisible ? update_form.formData.correo_pago : update_form.sourceData.correo_pago}}',
+		"correo_pago_cc" = '{{update_form.fieldState.correo_pago_cc.isVisible ? update_form.formData.correo_pago_cc : update_form.sourceData.correo_pago_cc}}',
+		"nombre_persona_pago" = '{{update_form.fieldState.nombre_persona_pago.isVisible ? update_form.formData.nombre_persona_pago : update_form.sourceData.nombre_persona_pago}}',
+		"metodopago" = '{{update_form.fieldState.metodopago.isVisible ? update_form.formData.metodopago : update_form.sourceData.metodopago}}',
+		"formapago" = '{{update_form.fieldState.formapago.isVisible ? update_form.formData.formapago : update_form.sourceData.formapago}}',
+		"razonsocial" = '{{update_form.fieldState.razonsocial.isVisible ? update_form.formData.razonsocial : update_form.sourceData.razonsocial}}'		
+	WHERE "idcliente" = {{data_table.selectedRow.idcliente}};

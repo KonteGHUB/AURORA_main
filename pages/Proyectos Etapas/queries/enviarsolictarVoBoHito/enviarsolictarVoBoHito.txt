@@ -1,0 +1,9 @@
+{
+  "idproyecto": "{{idproyecto_hito.text}}",
+  "hito_alcanzado": "{{selectHitoH.selectedOptionLabel}}",
+  "monto": "{{curMontoH.text}}",
+  "pm_correo": "{{inputParaH.text}}",
+  "pm_nombre": "{{inputNombreH.text}}",
+  "correo_cc": "{{inputCCH.text}}",
+  "texto_adicional": "{{inputInstruccionesH.text}}"
+}

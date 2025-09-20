@@ -1,0 +1,57 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "bottomRow": 4,
+  "defaultValue": "50",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onChange"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onChange"
+    }
+  ],
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "5t0642bqp6",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Paginación",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 8,
+  "leftColumn": 0,
+  "marks": "[\n  {\n    \"value\": 20,\n    \"label\": \"20\"\n  },\n  {\n    \"value\": 50,\n    \"label\": \"50\"\n  },\n  {\n    \"value\": 75,\n    \"label\": \"75\"\n  }\n]",
+  "max": "100",
+  "min": "10",
+  "mobileBottomRow": 8,
+  "mobileLeftColumn": 1,
+  "mobileRightColumn": 41,
+  "mobileTopRow": 0,
+  "needsErrorInfo": false,
+  "onChange": "RegistroHorasTable.pageNo = 1\ngetRegistroHorasTotal.run()\ngetRegistroHorasPaginado.run()",
+  "parentColumnSpace": 14.26171875,
+  "parentId": "f00ptuq7b8",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 35,
+  "shouldScroll": false,
+  "shouldTruncate": false,
+  "showMarksLabel": true,
+  "sliderSize": "s",
+  "step": "10",
+  "tooltipAlwaysOn": false,
+  "topRow": 0,
+  "type": "NUMBER_SLIDER_WIDGET",
+  "version": 1,
+  "widgetId": "2icd7dfrzm",
+  "widgetName": "PageSizeSlider"
+}

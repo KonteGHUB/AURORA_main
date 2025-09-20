@@ -1,0 +1,36 @@
+INSERT INTO public."emisores" (
+	"rfc",
+	"nombre",
+	"razon_social",
+	"regimen_fiscal",
+	"cp",
+	"calle",
+	"noint",
+	"noext",
+	"colonia",
+	"ciudad",
+	"correo_notificaciones",
+	"correo_notificaciones_cc",
+	"correo_contadora",
+	"correo_contadora_cc",
+	"activo",
+	"firmabot"
+)
+VALUES (
+		'{{insert_form_emisores.formData.rfc}}',
+	'{{insert_form_emisores.formData.nombre}}',
+	'{{insert_form_emisores.formData.razon_social}}',
+	'{{insert_form_emisores.formData.regimen_fiscal}}',
+	'{{insert_form_emisores.formData.cp}}',
+	'{{insert_form_emisores.formData.calle}}',
+	'{{insert_form_emisores.formData.noint}}',
+	'{{insert_form_emisores.formData.noext}}',
+	'{{insert_form_emisores.formData.colonia}}',
+	'{{insert_form_emisores.formData.ciudad}}',
+	'{{insert_form_emisores.formData.correo_notificaciones}}',
+	'{{insert_form_emisores.formData.correo_notificaciones_cc}}',
+	'{{insert_form_emisores.formData.correo_contadora}}',
+	'{{insert_form_emisores.formData.correo_contadora_cc}}',
+	'{{insert_form_emisores.formData.activo}}',
+	'{{insert_form_emisores.formData.firmabot}}'
+);

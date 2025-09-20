@@ -1,0 +1,5 @@
+SELECT * FROM public."emisores"
+WHERE "rfc" ilike '%{{data_table_emisores.searchText || ""}}%'
+ORDER BY "{{data_table_emisores.sortOrder.column || 'rfc'}}" {{data_table_emisores.sortOrder.order || 'ASC'}}
+LIMIT {{data_table_emisores.pageSize}}
+OFFSET {{(data_table_emisores.pageNo - 1) * data_table_emisores.pageSize}};

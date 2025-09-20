@@ -1,0 +1,10 @@
+UPDATE public."consultores" SET
+		"consultor" = '{{update_form_consultores.fieldState.consultor.isVisible ? update_form_consultores.formData.consultor : update_form_consultores.sourceData.consultor}}',
+		"NombreConsultor" = '{{update_form_consultores.fieldState.NombreConsultor.isVisible ? update_form_consultores.formData.NombreConsultor : update_form_consultores.sourceData.NombreConsultor}}',
+		"CorreoEmisor" = '{{update_form_consultores.fieldState.CorreoEmisor.isVisible ? update_form_consultores.formData.CorreoEmisor : update_form_consultores.sourceData.CorreoEmisor}}',
+    "telegram_chat_id" = '{{update_form_consultores.fieldState.telegram_chat_id.isVisible ? update_form_consultores.formData.telegram_chat_id : update_form_consultores.sourceData.telegram_chat_id}}',
+		"telegram_ultimomensaje" = '{{update_form_consultores.fieldState.telegram_ultimomensaje.isVisible ? update_form_consultores.formData.telegram_ultimomensaje : update_form_consultores.sourceData.telegram_ultimomensaje}}',
+		"regimenfiscal" = '{{update_form_consultores.fieldState.regimenfiscal.isVisible ? update_form_consultores.formData.regimenfiscal : update_form_consultores.sourceData.regimenfiscal}}',
+		"rfc" = '{{update_form_consultores.fieldState.rfc.isVisible ? update_form_consultores.formData.rfc : update_form_consultores.sourceData.rfc}}',
+		"correoCliente" = '{{update_form_consultores.fieldState.correoCliente.isVisible ? update_form_consultores.formData.correoCliente : update_form_consultores.sourceData.correoCliente}}'
+WHERE "idconsultor" = {{data_table_consultores.selectedRow.idconsultor}};

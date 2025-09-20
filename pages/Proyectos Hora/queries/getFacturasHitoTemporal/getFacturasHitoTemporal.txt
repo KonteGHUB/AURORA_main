@@ -1,0 +1,1 @@
+SELECT * FROM public."facturas_cxc" where idproyecto = 74

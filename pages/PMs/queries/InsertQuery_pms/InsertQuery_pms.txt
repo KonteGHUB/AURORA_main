@@ -1,0 +1,10 @@
+INSERT INTO public."pms" (
+	"idpm",
+	"nombre",
+	"idcliente",
+	"correo")
+VALUES (
+	'{{insert_form_pms.formData.idpm}}',
+	'{{insert_form_pms.formData.nombre}}',
+	'{{insert_form_pms.formData.idcliente}}',
+	'{{insert_form_pms.formData.correo}}');

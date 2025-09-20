@@ -1,0 +1,8 @@
+{
+  "folio": "{{Table1.selectedRow.folio}}",
+  "motivo": "{{(inputComentariosCancelacion.text == null?"":inputComentariosCancelacion.text)   }}",
+  "rfc": "{{getDatosContadora.data[0].rfc}}",
+  "correo_contadora": "{{inputCorreoContadora.text}}",
+	"correo_contadoracc": "{{inputCorreoContadoraCC.text}}",
+	"nombre_contadora": "{{inputNombreContadora.text}}"
+}

@@ -1,0 +1,2 @@
+DELETE FROM public."proyectos"
+  WHERE "idproyecto" = {{data_table.triggeredRow.idproyecto}};

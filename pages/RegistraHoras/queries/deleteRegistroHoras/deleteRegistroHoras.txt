@@ -1,0 +1,2 @@
+DELETE FROM registrotiempo
+WHERE idregistrotiempo = {{ RegistroHorasTable.selectedRow.idregistrotiempo }};

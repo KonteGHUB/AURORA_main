@@ -1,0 +1,2 @@
+DELETE FROM public."consultores"
+  WHERE "idconsultor" = {{data_table_consultores.triggeredRow.idconsultor}};

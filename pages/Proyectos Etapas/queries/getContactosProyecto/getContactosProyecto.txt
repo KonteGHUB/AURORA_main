@@ -1,0 +1,7 @@
+select p.idproyecto , c.cliente, p2.correo as correo_pm, p2.nombre as nombre_pm,
+e.correo_contadora, e.nombre_contadora 
+from proyectos p
+join pms p2 on p2.idpm = p.idpm 
+join clientes c on c.idcliente = p.idcliente 
+join emisores e on e.rfc = p.rfc_emisor 
+where p.idproyecto = {{idproyecto_hito.text}}

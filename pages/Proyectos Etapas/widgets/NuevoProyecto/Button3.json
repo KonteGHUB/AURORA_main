@@ -1,0 +1,56 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 71,
+  "boxShadow": "none",
+  "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "buttonStyle": "PRIMARY_BUTTON",
+  "buttonVariant": "PRIMARY",
+  "disabledWhenInvalid": true,
+  "dynamicBindingPathList": [
+    {
+      "key": "buttonColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "isDefaultClickDisabled": true,
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "t4d7zfcau6",
+  "leftColumn": 42,
+  "minWidth": 120,
+  "mobileBottomRow": 22,
+  "mobileLeftColumn": 47,
+  "mobileRightColumn": 63,
+  "mobileTopRow": 18,
+  "needsErrorInfo": false,
+  "onClick": "{{ \n  (function() {\n    const camposInvalidos = [\n      input_proyecto.isValid,\n      select_idcliente.isValid,\n      select_rfc_emisor.isValid,\n      select_tipo_cobro.isValid,\n      select_estatus.isValid,\n      Select_PM.isValid\n    ];\n\n    const todosValidos = camposInvalidos.every(Boolean);\n\n    if (!todosValidos) {\n      showAlert(\"Completa todos los campos requeridos antes de guardar.\", \"error\");\n      return;\n    }\n\n\t\tconst isPorHoras = select_tipo_cobro.selectedOptionValue === \"por_horas\";\nconst horas = Number(input_horascotizadas.text);\nconst costo = Number(input_costohora.text);\nconst subtotal = input_subtotal.value;\n\t\t\n\nif (isPorHoras && (isNaN(horas) || horas <= 0 || isNaN(costo) || costo <= 0)) {\n  showAlert(\"Si el tipo de cobro es 'Por horas', debes ingresar horas y costo válidos.\", \"error\");\n  return;\n} \nif(!isPorHoras && (isNaN(subtotal) || subtotal <= 0)){\n\tshowAlert(\"Si el tipo de cobro es 'Por hítos', debes ingresar subtotal válido.\", \"error\");\n  return;\n}\n\t\n\n\t\t\n    insertProyecto.run(\n      () => {\n        // ✅ Éxito: limpiar y cerrar modal\n        input_proyecto.setValue(\"\");\n        select_idcliente.setSelectedOption(null);\n        select_rfc_emisor.setSelectedOption(null);\n        select_tipo_cobro.setSelectedOption(null);\n        select_estatus.setSelectedOption(null);\n        Select_PM.setSelectedOption(null);\n        input_horascotizadas.setValue(\"\");\n        input_costohora.setValue(\"\");\n        input_subtotal.setValue(\"\");\n        closeModal(\"NuevoProyecto\"); // ← asegúrate que este sea el ID del modal\n        showAlert(\"Proyecto registrado correctamente.\", \"success\");\n      },\n      (err) => {\n        // ❌ Error\n        showAlert(\"Error al guardar: \" + err.message, \"error\");\n      }\n    );\n  })()\n}}\n",
+  "originalBottomRow": 71,
+  "originalTopRow": 67,
+  "parentId": "zv6s3penb8",
+  "placement": "CENTER",
+  "recaptchaType": "V3",
+  "renderMode": "CANVAS",
+  "resetFormOnClick": false,
+  "responsiveBehavior": "hug",
+  "rightColumn": 48,
+  "text": "Confirm",
+  "topRow": 67,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "r80ctec1mp",
+  "widgetName": "Button3"
+}

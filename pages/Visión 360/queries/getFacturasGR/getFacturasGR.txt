@@ -1,0 +1,1 @@
+SELECT folio,status FROM public."facturas_cxc"

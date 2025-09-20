@@ -1,0 +1,57 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "alignment": "left",
+  "animateLoading": true,
+  "bottomRow": 8,
+  "boxShadow": "none",
+  "defaultOptionValue": "h",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    }
+  ],
+  "dynamicHeight": "AUTO_HEIGHT",
+  "dynamicTriggerPathList": [],
+  "flexVerticalAlignment": "start",
+  "isDisabled": false,
+  "isInline": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "3hjxj7520h",
+  "label": "",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 19,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "mobileBottomRow": 7,
+  "mobileLeftColumn": 4,
+  "mobileRightColumn": 24,
+  "mobileTopRow": 1,
+  "needsErrorInfo": false,
+  "options": [
+    {
+      "label": "Horas",
+      "value": "h"
+    },
+    {
+      "label": "Etapas",
+      "value": "e"
+    }
+  ],
+  "originalBottomRow": 8,
+  "originalTopRow": 2,
+  "parentColumnSpace": 13.9814453125,
+  "parentId": "r4ds8h7kjv",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 27,
+  "topRow": 2,
+  "type": "RADIO_GROUP_WIDGET",
+  "version": 1,
+  "widgetId": "cbi2zp3491",
+  "widgetName": "radioView"
+}

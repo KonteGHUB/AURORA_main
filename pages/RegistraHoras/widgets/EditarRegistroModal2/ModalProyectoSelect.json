@@ -1,0 +1,68 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 21,
+  "boxShadow": "none",
+  "defaultOptionValue": "{{ ((options, serverSideFiltering) => (  RegistroHorasTable.selectedRow.idproyecto ))(ModalProyectoSelect.options, ModalProyectoSelect.serverSideFiltering) }}",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "sourceData"
+    },
+    {
+      "key": "defaultOptionValue"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": true,
+  "isVisible": true,
+  "key": "gs73lei1xu",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Proyecto",
+  "labelTextSize": "0.875rem",
+  "labelTooltip": "Seleccionar Proyecto",
+  "labelWidth": 5,
+  "leftColumn": 1,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 25,
+  "mobileLeftColumn": 2,
+  "mobileRightColumn": 22,
+  "mobileTopRow": 18,
+  "needsErrorInfo": false,
+  "optionLabel": "dsproyecto",
+  "optionValue": "idproyecto",
+  "originalBottomRow": 20,
+  "originalTopRow": 13,
+  "parentColumnSpace": 7.1171875,
+  "parentId": "0wi7jkvfm2",
+  "parentRowSpace": 10,
+  "placeholderText": "Seleccionar un proyecto",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 59,
+  "serverSideFiltering": false,
+  "sourceData": "{{getProyectosAll.data}}",
+  "topRow": 14,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "pkp955mcfm",
+  "widgetName": "ModalProyectoSelect"
+}
